@@ -157,7 +157,7 @@ async fn wait_for_sever(ws: &mut WsStream, timeout_ms: u32) -> bool {
 
 fn make_container(module_name: &str, uuid: &str, auth_token: &str, payload: EnginePayload) -> ContainerForEngine {
     ContainerForEngine {
-        version: 2,
+        version: 3,
         auth_token: auth_token.to_string(),
         module_name: module_name.to_string(),
         module_instance_uuid7: uuid.to_string(),
@@ -634,6 +634,7 @@ async fn main() {
             actor_platform: "stress-test".into(),
             actor_handle: "stress-test".into(),
             actor_uuid7: "".into(),
+            ..Default::default()
         }),
     )
     .await;
@@ -875,6 +876,7 @@ async fn main() {
             actor_platform: "stress-test".into(),
             actor_handle: "stress-test".into(),
             actor_uuid7: "".into(),
+            ..Default::default()
         }),
     )
     .await;
