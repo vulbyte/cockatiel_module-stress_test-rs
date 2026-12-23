@@ -427,7 +427,7 @@ async fn test_reconnect_invalid_token(results: &mut TestResults, config: &Config
 // ── Test: Authenticated message types ────────────────────────────────
 //
 // After auth, each Container payload type should be processed (not severed).
-// Ban, Commendation, Reprimand, Flag are sub-messages (not Container payloads)
+// Ban, Merit, Demerit, Flag are sub-messages (not Container payloads)
 // so they can't be sent directly — they'd need to be wrapped in a future
 // UserData/Command/Commands message. For now we test the actual Container oneof variants.
 
