@@ -175,6 +175,7 @@ fn make_connection_request(pin: i32, uuid: &str) -> ContainerForEngine {
             process_position: ProcessPosition::Connection as i32,
             priority: 100,
             module_instance_uuid7: uuid.to_string(),
+            ..Default::default()
         }),
     )
 }
@@ -585,6 +586,7 @@ async fn main() {
             command_flag: "".into(),
             command_description: "test".into(),
             command_flags: vec![],
+            ..Default::default()
         }),
     )
     .await;
@@ -852,6 +854,7 @@ async fn main() {
                     options: vec![],
                     value: String::new(),
                 }],
+                ..Default::default()
             }],
         }),
     )
@@ -904,6 +907,7 @@ async fn main() {
             process_position: ProcessPosition::Connection as i32,
             priority: 200,
             module_instance_uuid7: assigned_uuid.clone(),
+            ..Default::default()
         }),
     )
     .await;
